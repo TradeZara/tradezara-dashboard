@@ -404,13 +404,13 @@
 <div class="hero">
   <div class="hero-title">// DEVELOPER COMMAND CENTER<span class="cursor">_</span></div>
   <div class="hero-sub">CONTRIBUTOR INTELLIGENCE &amp; CODEBASE ANALYTICS</div>
-  <div class="hero-ts">LAST SYNC: <span>2026-12-18 17:05:10 UTC</span></div>
+  <div class="hero-ts">LAST SYNC: <span>2026-12-18 21:25:41 UTC</span></div>
 </div>
 
 <div class="metrics">
   <div class="metric">
     <div class="metric-label">Total Commits</div>
-    <div class="metric-value">3647</div>
+    <div class="metric-value">3648</div>
     <div class="metric-sub">across all repositories</div>
   </div>
   <div class="metric">
@@ -481,7 +481,7 @@
         <td class="lb-commits">
           <div class="lb-bar-wrap">
             <div class="lb-bar" style="width:100%;background:#00ff41"></div>
-            <span>1925</span>
+            <span>1926</span>
           </div>
         </td>
         <td class="lb-prs">765</td>
@@ -512,7 +512,7 @@
         </td>
         <td class="lb-commits">
           <div class="lb-bar-wrap">
-            <div class="lb-bar" style="width:14%;background:#00d4ff"></div>
+            <div class="lb-bar" style="width:13%;background:#00d4ff"></div>
             <span>260</span>
           </div>
         </td>
@@ -585,7 +585,7 @@
         <div class="card-info">
           <div class="card-name" style="color:#00ff41">ArtBreguez</div>
           <div class="card-stats">
-            <span class="stat-pill">1925 commits</span>
+            <span class="stat-pill">1926 commits</span>
             <span class="stat-pill">765 PRs merged</span>
           </div>
         </div>
@@ -727,7 +727,7 @@ const REPO_LABELS = ["pip-matrix","backtesting-framework","databento-server","tr
 
 // How long ago the last sync was. A dead pipeline has to read as
 // "SYNCED 3D AGO", not as a promise of freshness.
-const minutes = (Date.now() - Date.parse("2026-12-18T17:05:10.754Z")) / 60000;
+const minutes = (Date.now() - Date.parse("2026-12-18T21:25:41.061Z")) / 60000;
 document.getElementById('sync-ago').textContent =
   minutes < 2 ? 'JUST NOW'
   : minutes < 60 ? `${Math.floor(minutes)}M AGO`
@@ -744,7 +744,7 @@ new Chart(document.getElementById('activityChart'), {
   type: 'line',
   data: {
     labels: ["2026-09-27","2026-10-04","2026-10-11","2026-10-18","2026-10-25","2026-11-01","2026-11-08","2026-11-15","2026-11-22","2026-11-29","2026-12-06","2026-12-13"],
-    datasets: [{"label":"ArtBreguez","data":[58,33,10,101,4,84,237,98,176,61,0,5],"borderColor":"#00ff41","backgroundColor":"#00ff4122","tension":0.4,"fill":false,"pointRadius":3},{"label":"Antonio-Ramon","data":[51,59,12,30,27,17,56,39,12,26,10,10],"borderColor":"#ff0055","backgroundColor":"#ff005522","tension":0.4,"fill":false,"pointRadius":3},{"label":"robsongade","data":[3,8,0,7,3,0,0,0,0,0,0,0],"borderColor":"#00d4ff","backgroundColor":"#00d4ff22","tension":0.4,"fill":false,"pointRadius":3},{"label":"allanfigueira","data":[0,24,6,7,4,5,2,1,9,3,0,0],"borderColor":"#ffbb00","backgroundColor":"#ffbb0022","tension":0.4,"fill":false,"pointRadius":3},{"label":"tellesLeonardo","data":[11,0,9,2,3,0,17,9,0,0,6,1],"borderColor":"#bf00ff","backgroundColor":"#bf00ff22","tension":0.4,"fill":false,"pointRadius":3}]
+    datasets: [{"label":"ArtBreguez","data":[58,33,10,101,4,84,237,98,176,61,0,6],"borderColor":"#00ff41","backgroundColor":"#00ff4122","tension":0.4,"fill":false,"pointRadius":3},{"label":"Antonio-Ramon","data":[51,59,12,30,27,17,56,39,12,26,10,10],"borderColor":"#ff0055","backgroundColor":"#ff005522","tension":0.4,"fill":false,"pointRadius":3},{"label":"robsongade","data":[3,8,0,7,3,0,0,0,0,0,0,0],"borderColor":"#00d4ff","backgroundColor":"#00d4ff22","tension":0.4,"fill":false,"pointRadius":3},{"label":"allanfigueira","data":[0,24,6,7,4,5,2,1,9,3,0,0],"borderColor":"#ffbb00","backgroundColor":"#ffbb0022","tension":0.4,"fill":false,"pointRadius":3},{"label":"tellesLeonardo","data":[11,0,9,2,3,0,17,9,0,0,6,1],"borderColor":"#bf00ff","backgroundColor":"#bf00ff22","tension":0.4,"fill":false,"pointRadius":3}]
   },
   options: {
     responsive: true, maintainAspectRatio: false,
@@ -765,7 +765,7 @@ new Chart(document.getElementById('repoChart'), {
     labels: REPO_LABELS,
     datasets: [{
       label: 'Commits',
-      data: [1896,1561,84,39,19,12,12,10,10,2,1,1,0],
+      data: [1896,1561,84,39,19,12,12,10,10,3,1,1,0],
       backgroundColor: REPO_LABELS.map((_, i) => COLORS[i % COLORS.length] + '88'),
       borderColor: REPO_LABELS.map((_, i) => COLORS[i % COLORS.length]),
       borderWidth: 1,
@@ -788,7 +788,7 @@ new Chart(document.getElementById('radarChart'), {
   type: 'radar',
   data: {
     labels: ["Commits", "PRs", "Repos", "Recency"],
-    datasets: [{"label":"ArtBreguez","data":[100,100,100,98],"borderColor":"#00ff41","backgroundColor":"#00ff4133","pointBackgroundColor":"#00ff41"},{"label":"Antonio-Ramon","data":[64,46,40,98],"borderColor":"#ff0055","backgroundColor":"#ff005533","pointBackgroundColor":"#ff0055"},{"label":"robsongade","data":[14,10,10,85],"borderColor":"#00d4ff","backgroundColor":"#00d4ff33","pointBackgroundColor":"#00d4ff"},{"label":"allanfigueira","data":[6,5,20,95],"borderColor":"#ffbb00","backgroundColor":"#ffbb0033","pointBackgroundColor":"#ffbb00"},{"label":"tellesLeonardo","data":[4,4,20,98],"borderColor":"#bf00ff","backgroundColor":"#bf00ff33","pointBackgroundColor":"#bf00ff"}]
+    datasets: [{"label":"ArtBreguez","data":[100,100,100,98],"borderColor":"#00ff41","backgroundColor":"#00ff4133","pointBackgroundColor":"#00ff41"},{"label":"Antonio-Ramon","data":[64,46,40,98],"borderColor":"#ff0055","backgroundColor":"#ff005533","pointBackgroundColor":"#ff0055"},{"label":"robsongade","data":[13,10,10,85],"borderColor":"#00d4ff","backgroundColor":"#00d4ff33","pointBackgroundColor":"#00d4ff"},{"label":"allanfigueira","data":[6,5,20,95],"borderColor":"#ffbb00","backgroundColor":"#ffbb0033","pointBackgroundColor":"#ffbb00"},{"label":"tellesLeonardo","data":[4,4,20,98],"borderColor":"#bf00ff","backgroundColor":"#bf00ff33","pointBackgroundColor":"#bf00ff"}]
   },
   options: {
     responsive: true, maintainAspectRatio: false,
@@ -807,7 +807,7 @@ new Chart(document.getElementById('radarChart'), {
 });
 
 // Repo cards
-const repoData = {"pip-matrix":{"commits":1896,"contributors":6},"backtesting-framework":{"commits":1561,"contributors":5},"databento-server":{"commits":84,"contributors":1},"trading-view-ws":{"commits":39,"contributors":1},"tradezara-dashboard":{"commits":19,"contributors":1},"graph_api_hft":{"commits":12,"contributors":1},"polygon":{"commits":12,"contributors":1},".github":{"commits":10,"contributors":1},"workspace-ui-prototypes":{"commits":10,"contributors":1},"workspaces-spikes":{"commits":2,"contributors":1},"example-api-oauth":{"commits":1,"contributors":1},"tradezara-knowledge-base":{"commits":1,"contributors":1},"correlation-modelling":{"commits":0,"contributors":0}};
+const repoData = {"pip-matrix":{"commits":1896,"contributors":6},"backtesting-framework":{"commits":1561,"contributors":5},"databento-server":{"commits":84,"contributors":1},"trading-view-ws":{"commits":39,"contributors":1},"tradezara-dashboard":{"commits":19,"contributors":1},"graph_api_hft":{"commits":12,"contributors":1},"polygon":{"commits":12,"contributors":1},".github":{"commits":10,"contributors":1},"workspace-ui-prototypes":{"commits":10,"contributors":1},"workspaces-spikes":{"commits":3,"contributors":1},"example-api-oauth":{"commits":1,"contributors":1},"tradezara-knowledge-base":{"commits":1,"contributors":1},"correlation-modelling":{"commits":0,"contributors":0}};
 const grid = document.getElementById('repo-grid');
 const repoColors = ['#00d4ff','#00ff41','#ff0055','#ffbb00','#bf00ff','#00d4ff','#00ff41'];
 Object.entries(repoData).forEach(([repo, stats], i) => {
